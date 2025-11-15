@@ -1,0 +1,10 @@
+[package]
+name = "validation-client"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rmcp = { version = "0.8.5", features = ["client", "transport-child-process"] }
+tokio = { version = "1", features = ["full"] }
+process-wrap = "8.2"
+anyhow = "1.0"

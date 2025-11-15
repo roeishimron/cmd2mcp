@@ -1,0 +1,8 @@
+[workspace]
+
+members = [
+    "dummy-server",
+    "validation-client",
+]
+
+resolver = "2"
